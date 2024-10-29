@@ -4,4 +4,4 @@
 For testing the gpio pins, go to `~/arcade`. To build the program:
 1. cd into `build`
 2. use `make` to compile
-3. use `./main` to run the program
+3. execute the program with `./main`
