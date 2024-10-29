@@ -9,3 +9,5 @@ For testing the gpio pins, go to `~/arcade`. To build the program:
 
 Pi pinout
 ![image](https://github.com/user-attachments/assets/4186472f-51c1-49bc-b39a-368ebc176515)
+
+[pigpio docs](https://abyz.me.uk/rpi/pigpio/cif.html)
