@@ -1,4 +1,22 @@
-To develop on the RPi
+Prerequisites:
+- Have PiOS bullseye installed (cause OpenGL issues 👎 )
+
+Setting up the Pi: (courtesy of https://github.com/raysan5/raylib/wiki/Working-on-Raspberry-Pi)
+1. Clone from github using ``
+2. Build with this line `make PLATFORM=PLATFORM_DESKTOP GRAPHICS=GRAPHICS_API_OPENGL_21`
+3. Here are some dependencies you might need:
+
+```
+sudo apt-get install --no-install-recommends raspberrypi-ui-mods lxterminal gvfs
+sudo apt-get install libx11-dev libxcursor-dev libxinerama-dev libxrandr-dev libxi-dev libasound2-dev mesa-common-dev libgl1-mesa-dev
+```
+4. To make it can run a raylib program you can navigate to `raylib/examples`, then run the same build command.
+
+Folder structure:
+
+Give mac a moment to update this.
+
+Logging into the Pi:
 1. Connect the pi to the network with ethernet.
 2. ssh into the pi with `ssh arcade@arcade.local` and the password `techteambestteam`
 
