@@ -2,7 +2,7 @@ Prerequisites:
 - Have PiOS bullseye installed (cause OpenGL issues 👎 )
 
 Setting up the Pi: (courtesy of https://github.com/raysan5/raylib/wiki/Working-on-Raspberry-Pi)
-1. Clone from github using ``
+1. Clone from github using `git clone https://github.com/raysan5/raylib.git`
 2. Build with this line `make PLATFORM=PLATFORM_DESKTOP GRAPHICS=GRAPHICS_API_OPENGL_21`
 3. Here are some dependencies you might need:
 
