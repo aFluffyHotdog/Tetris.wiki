@@ -12,9 +12,14 @@ sudo apt-get install libx11-dev libxcursor-dev libxinerama-dev libxrandr-dev lib
 ```
 4. To make it can run a raylib program you can navigate to `raylib/examples`, then run the same build command.
 
-Folder structure:
-
-Give mac a moment to update this.
+After we've compiled raylib, let's worry about folder structure:
+1. Create a `build` folder
+2. Put `raylib.h` into an `include` folder
+3. Put `raylib.a` into an `lib` folder
+4. run `cmake -B build`
+5. run `cmake --build build`
+6. `cd build`
+7. `./Tetris`
 
 Logging into the Pi:
 1. Connect the pi to the network with ethernet.
